@@ -18,7 +18,11 @@ $ helm init --history-max 200
 $ helm install --name itslaves-redis --values values.yaml stable/redis
 ```
 
-> https://github.com/helm/charts/blob/master/stable/redis/values.yaml
+### 세부 옵션
+
+https://github.com/helm/charts/blob/master/stable/redis/values.yaml
+
+https://github.com/helm/charts/tree/master/stable/redis#configuration
 
 
 ```sh

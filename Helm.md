@@ -16,8 +16,6 @@ $ helm init --history-max 200
 
 ```sh
 $ helm install stable/redis --name itslaves-redis
-
-helm install stable/redis --name itslaves-redis
 NAME:   itslaves-redis
 LAST DEPLOYED: Sun Apr  7 21:29:20 2019
 NAMESPACE: default

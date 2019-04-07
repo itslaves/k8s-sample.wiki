@@ -12,7 +12,7 @@ brew install kubernetes-helm
 helm init --history-max 200
 ```
 
-## 패키지 설치
+## Chart 설치
 
 ```sh
 helm install stable/redis

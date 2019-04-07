@@ -15,7 +15,13 @@ $ helm init --history-max 200
 ## Chart 설치
 
 ```sh
-$ helm install stable/redis --name itslaves-redis
+$ helm install --name itslaves-redis --values values.yaml stable/redis
+```
+
+> https://github.com/helm/charts/blob/master/stable/redis/values.yaml
+
+
+```sh
 NAME:   itslaves-redis
 LAST DEPLOYED: Sun Apr  7 21:29:20 2019
 NAMESPACE: default
@@ -79,9 +85,3 @@ To connect to your database from outside the cluster execute the following comma
     kubectl port-forward --namespace default svc/itslaves-redis 6379:6379 &
     redis-cli -h 127.0.0.1 -p 6379 -a $REDIS_PASSWORD
 ```
-
-## 환경 변수 셋팅
-
-$ helm install --name itslaves-redis --values values.yaml stable/redis
-
-> https://github.com/helm/charts/blob/master/stable/redis/values.yaml

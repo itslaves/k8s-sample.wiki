@@ -87,6 +87,8 @@ https://github.com/helm/charts/tree/master/stable/redis#configuration
 
 ### ElasticSearch
 
+공홈꺼 참고하기 : https://github.com/elastic/helm-charts/blob/master/elasticsearch/examples/docker-for-mac/values.yaml
+
 https://github.com/helm/charts/tree/master/stable/elasticsearch
 
 ```sh
